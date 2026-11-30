@@ -23,6 +23,9 @@ export default function FunnelLayout({ children }: { children: React.ReactNode }
       </header>
       <div className="flex flex-1 flex-col justify-center px-4 py-4 sm:py-6">{children}</div>
       <footer className="px-4 pb-2 text-center text-[11px] leading-snug text-[#6b7673]">
+        <span className="block font-semibold text-[#4A4A4A]">
+          For adults 18+. Consult a licensed health professional. A valid prescription is required.
+        </span>
         Not medical advice. Results vary. Compounded medications are not FDA-approved.{" "}
         <Link href="/privacy-policy" className="underline">Privacy</Link>
         {" · "}
