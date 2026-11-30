@@ -34,7 +34,7 @@ export default function PeptideOfferPage() {
         Next
       </Link>
       <p className="mx-auto mt-4 max-w-md text-sm text-[#4A4A4A]">
-        Every plan starts with a visit with a licensed provider. Nothing is prescribed without one.
+        Every plan starts with a Zoom visit with a licensed provider. Nothing is prescribed without one.
       </p>
     </div>
   );
