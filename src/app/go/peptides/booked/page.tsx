@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function PeptideBookedPage() {
   return (
     <div className="mx-auto max-w-xl text-center">
-      <MetaPixel pixelId={PEPTIDE_FUNNEL.pixelId} events={["Schedule"]} />
+      <MetaPixel pixelId={PEPTIDE_FUNNEL.pixelId} events={["Schedule", "Contact"]} />
       <h1 className="text-[30px] font-medium leading-[1.15] text-[#2B2B2B] sm:text-[44px]">
         You&apos;re set. <strong className="font-extrabold text-teal">We&apos;ll call you.</strong>
       </h1>

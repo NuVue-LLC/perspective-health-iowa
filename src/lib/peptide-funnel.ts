@@ -6,7 +6,8 @@
 //   /go/peptides/not-a-fit  shown when a qualifying answer is No
 //   /go/peptides/book       callback request form, emails the front desk via
 //                           /api/peptide-callback               (CallbackStart)
-//   /go/peptides/booked     callback confirmed                (Schedule)
+//   /go/peptides/booked     callback confirmed                (Schedule + Contact, so ads
+//                           optimizing for Contact count calls and callbacks)
 // then the front desk calls, checks insurance and books the consult with Stacey.
 //
 // Wording rules (see docs/peptide-marketing-research.md): no peptide names,
