@@ -28,11 +28,13 @@ export const PEPTIDE_FUNNEL = {
     "Are you 18 or older?",
     "The consult is a medical visit. It isn't free, but it may be covered by insurance. OK?",
   ],
-  // Shown on the hook page and the call panel. Clinic-set discount; clear it to hide.
-  offer: "25% off your first peptide order",
-  // Same offer split for the big badge: headline number, then what it applies to.
-  offerBig: "25% off",
-  offerRest: "your first peptide order",
+  // New-patient discount. Left empty so nothing shows on the funnel: Meta scans
+  // the page an ad links to, and a discount on a prescription product reads as
+  // promoting the drug (Drugs and Pharmaceuticals policy, ads rejected 2026-11-30).
+  // The front desk still mentions it by phone. Fill these in to show it again.
+  offer: "",
+  offerBig: "",
+  offerRest: "",
   officeHours: "Mon, Tue, Thu, Fri 8 to 5 · Wed 8 to 12",
   video: {
     src: "/videos/peptide-call.mp4",
