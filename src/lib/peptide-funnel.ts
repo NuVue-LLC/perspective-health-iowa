@@ -8,6 +8,12 @@
 //                           /api/peptide-callback               (CallbackStart)
 //   /go/peptides/booked     callback confirmed                (Schedule + Contact, so ads
 //                           optimizing for Contact count calls and callbacks)
+//
+// Second funnel for a separate campaign (same call, callback and not-a-fit pages):
+//   /go/peptide-consult       hook + the 3 qualifying taps on one screen
+//                             (ViewContent on load; InitiateCheckout on the first answer)
+//   /go/peptide-consult/call  same call step                    (Lead; Contact on tap)
+//
 // then the front desk calls, checks insurance and books the consult with Stacey.
 //
 // Wording rules (see docs/peptide-marketing-research.md): no peptide names,
