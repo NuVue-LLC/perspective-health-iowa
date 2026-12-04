@@ -51,7 +51,7 @@ export const SITE_CONFIG = {
   hocattMonthlyPlan: {
     price: 395,
     sessions: 4,
-    signupUrl: "https://square.link/u/Jt9mZdPP" as string | null,
+    signupUrl: "https://square.link/u/ZU6Bpuin" as string | null,
   },
   hugoPackages: [
     {
