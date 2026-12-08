@@ -28,7 +28,7 @@ function Choice<T extends string>({ options, value, onChange, label }: { options
 }
 
 // Name, phone and a time window. Emails the front desk; no health details.
-export function CallbackForm({ phone }: { phone: string }) {
+export function CallbackForm({ phone, bookedHref = "/go/peptides/booked" }: { phone: string; bookedHref?: string }) {
   const router = useRouter();
   const [name, setName] = useState("");
   const [tel, setTel] = useState("");
@@ -51,7 +51,7 @@ export function CallbackForm({ phone }: { phone: string }) {
         body: JSON.stringify({ name, phone: tel, day, time, company }),
       });
       if (!res.ok) throw new Error(String(res.status));
-      router.push("/go/peptides/booked");
+      router.push(bookedHref);
     } catch {
       setBusy(false);
       setError(`That didn't go through. Please try again, or call us at ${phone}.`);

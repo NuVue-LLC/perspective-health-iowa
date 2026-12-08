@@ -7,12 +7,24 @@ import { Steps } from "@/components/funnel/Steps";
 
 // The "you're a fit, call now" step. Shared by both peptide funnels, which
 // differ only in how many steps come before it.
-export function PeptideCallStep({ step, total }: { step: number; total: number }) {
+export function PeptideCallStep({
+  step,
+  total,
+  pixelId = PEPTIDE_FUNNEL.pixelId,
+  base = "/go/peptides",
+}: {
+  step: number;
+  total: number;
+  /** Which Meta dataset this funnel reports to. */
+  pixelId?: string;
+  /** Where this funnel's callback pages live. */
+  base?: string;
+}) {
   const { video } = PEPTIDE_FUNNEL;
   return (
     <div className="mx-auto w-full max-w-5xl text-center">
       {/* Reaching this page means all three qualifying answers were Yes. */}
-      <MetaPixel pixelId={PEPTIDE_FUNNEL.pixelId} events={["Lead"]} />
+      <MetaPixel pixelId={pixelId} events={["Lead"]} />
       <Steps current={step} total={total} />
       <h1 className="text-[26px] font-medium leading-[1.15] text-[#2B2B2B] sm:text-[38px]">
         You&apos;re a fit. <strong className="font-extrabold text-teal">Call now</strong> to take the next step.
@@ -33,6 +45,7 @@ export function PeptideCallStep({ step, total }: { step: number; total: number }
               hours={PEPTIDE_FUNNEL.officeHours}
               callbacks={CALLBACKS_ENABLED}
               offer={PEPTIDE_FUNNEL.offer}
+              callbackHref={`${base}/book`}
             />
           }
         />

@@ -10,12 +10,14 @@ export function CallPanel({
   hours,
   callbacks,
   offer,
+  callbackHref = "/go/peptides/book",
 }: {
   phone: string;
   phoneRaw: string;
   hours: string;
   callbacks: boolean;
   offer?: string;
+  callbackHref?: string;
 }) {
   return (
     <div className="text-center">
@@ -43,7 +45,7 @@ export function CallPanel({
       <p className="text-sm text-[#4A4A4A]">{hours}</p>
       {callbacks && (
         <Link
-          href="/go/peptides/book"
+          href={callbackHref}
           className="mt-4 inline-block text-base font-semibold text-teal-700 underline underline-offset-4"
         >
           Can&apos;t talk right now? Request a callback
