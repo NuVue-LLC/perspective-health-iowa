@@ -27,7 +27,7 @@ export const CALLBACKS_ENABLED = !!process.env.RESEND_API_KEY || process.env.NOD
 
 export const PEPTIDE_FUNNEL = {
   // Clinic's Meta pixel. Events carry no personal or health details.
-  pixelId: process.env.NEXT_PUBLIC_META_PIXEL_ID || "811186594320105",
+  pixelId: process.env.NEXT_PUBLIC_META_PIXEL_ID || "1310411194602805",
   // Asked on /start. Any "No" goes to /not-a-fit. No health questions.
   questions: [
     "Are you in Iowa?",
