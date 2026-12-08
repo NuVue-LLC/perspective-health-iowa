@@ -55,6 +55,9 @@ export function VslPlayer(props: Props) {
     }
   }, [idx]);
 
+  const watched = useRef(0);
+  const lastTime = useRef(0);
+
   const once = (name: string) => {
     if (fired.current[name]) return;
     fired.current[name] = true;
@@ -86,7 +89,16 @@ export function VslPlayer(props: Props) {
     const v = video.current;
     if (!v) return;
     setTime(v.currentTime);
-    if (v.currentTime / dur >= 0.5) once("VideoHalf");
+    // Watch depth, each sent once per page view: Video25, VideoHalf, Video75.
+    // Counts seconds actually played, so jumping ahead with a chapter chip
+    // does not count as having watched the part that was skipped.
+    const step = v.currentTime - lastTime.current;
+    if (step > 0 && step < 1.5) watched.current += step;
+    lastTime.current = v.currentTime;
+    const pct = watched.current / dur;
+    if (pct >= 0.25) once("Video25");
+    if (pct >= 0.5) once("VideoHalf");
+    if (pct >= 0.75) once("Video75");
   };
 
   const tick = (i: number) => {
