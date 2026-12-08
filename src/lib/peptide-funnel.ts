@@ -31,7 +31,7 @@ export const CALLBACKS_ENABLED = !!process.env.RESEND_API_KEY || process.env.NOD
 // exists; with no ID the pages work and simply send no pixel events.
 export const PEPTIDE_FACTS = {
   base: "/go/peptide-therapy",
-  pixelId: process.env.NEXT_PUBLIC_META_PIXEL_ID_FACTS || "",
+  pixelId: process.env.NEXT_PUBLIC_META_PIXEL_ID_FACTS || "1557871639726811",
 };
 
 export const PEPTIDE_FUNNEL = {
