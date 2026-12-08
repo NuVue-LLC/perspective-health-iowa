@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 export default function PeptideBookPage() {
-  if (!CALLBACKS_ENABLED) redirect("/go/peptide-facts/call");
+  if (!CALLBACKS_ENABLED) redirect("/go/peptide-therapy/call");
   return (
     <div className="mx-auto w-full max-w-md text-center">
       <MetaPixel pixelId={PEPTIDE_FACTS.pixelId} events={["CallbackStart"]} />

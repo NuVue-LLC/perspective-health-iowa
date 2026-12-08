@@ -26,11 +26,11 @@
 export const CALLBACKS_ENABLED = !!process.env.RESEND_API_KEY || process.env.NODE_ENV !== "production";
 
 // Third funnel, for the campaign in the second ad account. It shares nothing
-// with the two above: its own pages (/go/peptide-facts/...) and its own Meta
+// with the two above: its own pages (/go/peptide-therapy/...) and its own Meta
 // dataset, so each ad account's numbers stay apart. Empty until the dataset
 // exists; with no ID the pages work and simply send no pixel events.
 export const PEPTIDE_FACTS = {
-  base: "/go/peptide-facts",
+  base: "/go/peptide-therapy",
   pixelId: process.env.NEXT_PUBLIC_META_PIXEL_ID_FACTS || "",
 };
 

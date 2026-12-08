@@ -44,8 +44,8 @@ export default function PeptideConsultPage() {
       </div>
       <Qualifier
         questions={PEPTIDE_FUNNEL.questions}
-        yesHref="/go/peptide-facts/call"
-        noHref="/go/peptide-facts/not-a-fit"
+        yesHref="/go/peptide-therapy/call"
+        noHref="/go/peptide-therapy/not-a-fit"
         cta="See if it's a fit"
         startEvent="InitiateCheckout"
         compact
